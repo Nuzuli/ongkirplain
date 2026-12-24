@@ -7,7 +7,7 @@ berat tertagih (aktual vs volumetrik) dan totalnya.
 import json
 import math
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 
 def berat_volumetrik(panjang_cm, lebar_cm, tinggi_cm, pembagi=6000):
